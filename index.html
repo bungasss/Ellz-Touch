@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07131b">
+<title>Ellz Touch</title>
+<style>
+:root{--bg:#07131b;--panel:#0d2029;--line:#1b4a4b;--mint:#68f0c4;--mint2:#a5ffe0;--text:#eafff8;--muted:#9ab9b4}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% 0,#123c3b 0,transparent 40%),var(--bg);color:var(--text);font:15px system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:28px 20px 16px;display:flex;align-items:center;gap:14px}.logo{width:52px;height:52px;border-radius:17px;background:linear-gradient(135deg,#75ffd1,#0a766d);display:grid;place-items:center;color:#05221d;font-size:27px;font-weight:900;box-shadow:0 0 28px #46eac455}
+h1{font-size:24px;margin:0;letter-spacing:1px}header p{margin:3px 0 0;color:var(--muted);font-size:12px;letter-spacing:2px}
+main{padding:0 16px 30px;max-width:700px;margin:auto}.hero{border:1px solid #23605a;border-radius:24px;padding:20px;background:linear-gradient(135deg,#0b302e,#0b1725 65%);position:relative;overflow:hidden;margin:10px 0 18px}
+.hero:after{content:"";position:absolute;width:190px;height:190px;border:1px solid #68f0c422;border-radius:50%;right:-75px;top:-70px;box-shadow:0 0 0 25px #68f0c40a,0 0 0 50px #68f0c407}
+.eyebrow{color:var(--mint);font-size:11px;letter-spacing:2px;font-weight:800}.hero h2{font-size:27px;line-height:1.02;margin:12px 0 8px;max-width:360px}.hero p{color:var(--muted);font-size:12px;max-width:390px;margin:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:20px}
+.stat{background:#07151bbd;border:1px solid #1c4b49;border-radius:14px;padding:12px 8px;text-align:center}.stat strong{display:block;color:var(--mint);font-size:21px}.stat small{color:var(--muted);font-size:10px;letter-spacing:1px}
+.section-title{display:flex;justify-content:space-between;align-items:center;margin:24px 3px 12px}.section-title h3{margin:0;font-size:16px}.section-title span{color:var(--muted);font-size:11px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.tile{background:linear-gradient(145deg,#102630,#0a1821);border:1px solid #1a4145;border-radius:17px;padding:15px;min-height:115px}.tile .ico{width:34px;height:34px;border-radius:11px;background:#174b45;color:var(--mint);display:grid;place-items:center;font-size:18px;margin-bottom:10px}.tile b{display:block;font-size:13px}.tile small{display:block;color:var(--muted);font-size:11px;margin-top:5px;line-height:1.35}
+.switch{float:right;width:38px;height:22px;border:0;border-radius:20px;background:#29414a;padding:3px;cursor:pointer}.switch:before{content:"";display:block;width:16px;height:16px;border-radius:50%;background:#a5b8bb;transition:.2s}.switch.on{background:#2b987c}.switch.on:before{transform:translateX(16px);background:#d9fff2}
+button.action{width:100%;margin-top:15px;border:1px solid #55dcb4;background:#123d38;color:var(--mint2);padding:14px;border-radius:14px;font-weight:700;letter-spacing:.5px;cursor:pointer}
+.note{font-size:11px;color:var(--muted);line-height:1.5;margin:16px 4px}
+footer{position:sticky;bottom:0;background:#061118ee;backdrop-filter:blur(12px);border-top:1px solid #18353c;display:flex;justify-content:space-around;padding:10px 5px calc(10px + env(safe-area-inset-bottom));color:#8ba8a7;font-size:10px}
+footer button{background:none;border:0;color:inherit;display:grid;gap:4px;justify-items:center;font:inherit}footer .active{color:var(--mint)}footer span{font-size:20px}
+#toast{position:fixed;bottom:85px;left:50%;transform:translateX(-50%);background:#d6fff1;color:#06221b;padding:11px 16px;border-radius:12px;font-size:12px;font-weight:700;display:none;max-width:90%;text-align:center}
+@media(min-width:560px){.hero h2{font-size:34px}.grid{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="logo">B</div><div><h1>ELLZ TOUCH</h1><p>GAME COMPANION • CONCEPT UI</p></div></header>
+<main>
+<section class="hero">
+<div class="eyebrow">WELCOME TO BUNGAS</div>
+<h2>PLAY SMART.<br>PLAY YOUR WAY.</h2>
+<p>Panel pendamping game dengan tampilan modern, kontrol praktis, dan informasi perangkat.</p>
+<div class="stats">
+<div class="stat"><strong id="ram">--</strong><small>MEMORI</small></div>
+<div class="stat"><strong id="fps">60</strong><small>FPS TARGET</small></div>
+<div class="stat"><strong id="battery">--</strong><small>BATERAI</small></div>
+</div>
+</section>
+<div class="section-title"><h3>Game tools</h3><span>QUICK ACCESS</span></div>
+<div class="grid">
+<div class="tile"><button class="switch" aria-label="Aktifkan mode fokus" data-name="Mode fokus"></button><div class="ico">◉</div><b>Mode fokus</b><small>Kurangi gangguan saat bermain.</small></div>
+<div class="tile"><button class="switch" aria-label="Aktifkan tap mode" data-name="Tap mode"></button><div class="ico">⌁</div><b>Tap mode</b><small>Pengingat area sentuh di layar.</small></div>
+<div class="tile"><button class="switch" aria-label="Aktifkan crosshair" data-name="Crosshair" ></button><div class="ico">＋</div><b>Crosshair</b><small>Reticle visual dalam halaman demo.</small></div>
+<div class="tile"><button class="switch" aria-label="Aktifkan monitor" data-name="Monitor"></button><div class="ico">▥</div><b>Monitor</b><small>Panel statistik contoh.</small></div>
+<div class="tile"><button class="switch" aria-label="Aktifkan kunci orientasi" data-name="Kunci orientasi"></button><div class="ico">▣</div><b>Kunci orientasi</b><small>Preferensi orientasi (demo).</small></div>
+<div class="tile"><button class="switch" aria-label="Aktifkan tampilan bersih" data-name="Tampilan bersih"></button><div class="ico">✧</div><b>Tampilan bersih</b><small>Sembunyikan elemen dekoratif.</small></div>
+</div>
+<button class="action" id="launch">BUKA PANEL GAME</button>
+<p class="note">Catatan: Ini prototype HTML. Tombol dan angka bersifat simulasi, bukan pengukur FPS/RAM sungguhan dan tidak membuat overlay di atas game lain. Fitur overlay Android memerlukan pengembangan native serta izin sistem.</p>
+</main>
+<footer><button class="active"><span>⌂</span>Beranda</button><button><span>▦</span>Tools</button><button><span>◉</span>Monitor</button><button><span>⚙</span>Setelan</button></footer>
+<div id="toast" role="status"></div>
+<script>
+const toast=document.getElementById('toast');let toastTimer;
+function showToast(msg){toast.textContent=msg;toast.style.display='block';clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.style.display='none',2200)}
+document.querySelectorAll('.switch').forEach(s=>s.addEventListener('click',()=>{s.classList.toggle('on');showToast(s.dataset.name+(s.classList.contains('on')?' aktif (demo)':' nonaktif'))}));
+document.getElementById('launch').addEventListener('click',()=>showToast('Panel Ellz Touch dibuka (prototype)'));
+document.querySelectorAll('footer button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('footer button').forEach(x=>x.classList.remove('active'));b.classList.add('active');showToast('Menu '+b.textContent.trim())}));
+document.getElementById('ram').textContent='—';document.getElementById('battery').textContent='—';
+</script>
+</body>
+</html>

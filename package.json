@@ -1,0 +1,17 @@
+{
+  "name": "ellz-touch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ellz Touch HTML prototype wrapped with Capacitor",
+  "scripts": {
+    "build": "echo Static HTML ready",
+    "cap:sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.0",
+    "@capacitor/core": "^7.4.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.0"
+  }
+}
